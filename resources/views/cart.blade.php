@@ -177,7 +177,7 @@ document.addEventListener('DOMContentLoaded', function () {
     @endif
 
     <script>
-  const stripe = Stripe('pk_test_51NW0QtFfAGcfh91IMQJwK8ZMgSki5R2qKSMEzIPTYG5l10qyvOQdAtUeVo38yCJBQYbaZhf66wGEQzzWl1jZGngB00EVXeOt82');
+  const stripe = Stripe("{{ config('services.stripe.key') }}");
 
   const checkoutButton = document.getElementById('checkout-button');
   const csrfToken = document.querySelector('input[name="_token"]').value;
